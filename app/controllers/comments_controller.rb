@@ -8,7 +8,7 @@ class CommentsController < ApplicationController
 
   private
     def set_post
-      @post = Post.find(params[:post_id])
+      @post = Pos.find(params[:post_id])
     end
 end
 
